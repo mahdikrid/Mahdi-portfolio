@@ -139,7 +139,7 @@ header {
 
 /* Projects Section */
 #projects {
-    background: url('documents/projects-bg.jpg') center/cover no-repeat;
+    background: url('images/projects-bg.jpg') center/cover no-repeat;
     position: relative;
     color: #e5e7eb;
 }
