@@ -1,79 +1,109 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mahdi Krid | Game Developer</title>
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<header class="hero">
+<header>
+    <nav class="navbar">
+        <div class="logo">Mahdi Krid</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
     <h1>Mahdi Krid</h1>
     <h2>Game Developer | Unity & C#</h2>
     <p>Recent Game Development graduate from the American University of Malta</p>
     <a href="#contact" class="btn">Contact Me</a>
-</header>
+</section>
 
-<section class="section">
+<section class="section" id="about">
     <h3>About Me</h3>
     <p>
-        I recently completed my studies in <strong>Game Development</strong> at the
-        <strong>American University of Malta</strong>.
-        During my academic journey, I worked on multiple Unity-based projects,
-        focusing on gameplay mechanics, logic, and interactive systems.
+        I chose game development because I have been passionate about video games since a young age. Playing and exploring new games has always inspired me to understand how games are designed and built.
     </p>
     <p>
-        I am motivated, adaptable, and eager to gain real-world experience through
-        internships or junior opportunities in the game industry.
+        I enjoy <strong>gameplay development and creativity</strong>, focusing on how mechanics, interaction, and player experience come together to create engaging games. I am seeking an internship or junior position to contribute to a development team.
     </p>
 </section>
 
-<section class="section">
+<section class="section" id="skills">
     <h3>Skills</h3>
     <ul class="skills">
         <li>Unity Engine</li>
         <li>C# Programming</li>
         <li>Gameplay Mechanics</li>
-        <li>Game Logic</li>
+        <li>UI Systems</li>
+        <li>Basic AI</li>
+        <li>Level Design</li>
         <li>Debugging & Problem Solving</li>
-        <li>Basic Level Design</li>
-        <li>Git (Basic)</li>
+        <li>Git / Version Control</li>
     </ul>
 </section>
 
-<section class="section">
-    <h3>Projects & Academic Experience</h3>
-    <div class="project">
-        <h4>Academic Unity Projects</h4>
-        <p>
-            Developed multiple prototype games as part of coursework using Unity and C#.
-            Implemented player movement, UI systems, basic AI behavior, and core gameplay mechanics.
-        </p>
-        <p class="note">
-            Some academic projects were not preserved, but the technical experience and
-            development skills gained remain strong.
-        </p>
-    </div>
-</section>
+<section class="section" id="projects">
+    <h3>Projects</h3>
+    <div class="projects-container">
 
-<section class="section">
-    <h3>Curriculum Vitae</h3>
-    <p>
-        <a href="CV.pdf" class="btn" download>Download My CV (PDF)</a>
-    </p>
+        <div class="project-card">
+            <div class="project-image">Placeholder</div>
+            <h4>2D Platformer (Unity)</h4>
+            <p>Created a 2D platformer prototype with multiple levels and collectibles.</p>
+            <p><strong>Role:</strong> Player movement, physics, UI, basic AI.</p>
+        </div>
+
+        <div class="project-card">
+            <div class="project-image">Placeholder</div>
+            <h4>Puzzle Game (Unity)</h4>
+            <p>Designed a puzzle game focusing on logic challenges and interactive mechanics.</p>
+            <p><strong>Role:</strong> Game logic, interactive puzzles, scoring system.</p>
+        </div>
+
+        <div class="project-card">
+            <div class="project-image">Placeholder</div>
+            <h4>Academic Game Jam Project</h4>
+            <p>Mini-game created in a team during a 48-hour game jam.</p>
+            <p><strong>Role:</strong> Gameplay implementation, level testing, UX polish.</p>
+        </div>
+
+    </div>
 </section>
 
 <section class="section" id="contact">
     <h3>Contact</h3>
-    <p>Email: <a href="mailto:mahdi.krid2@gmail.com">your@email.com</a></p>
+    <p>Email: <a href="mailto:your@email.com">your@email.com</a></p>
     <p>Location: Open to relocation / Remote</p>
+    <a href="CV.pdf" class="btn" download>Download My CV</a>
 </section>
 
 <footer>
     <p>© 2026 Mahdi Krid</p>
 </footer>
 
+<script>
+    // Smooth scrolling
+    const links = document.querySelectorAll('.nav-links a');
+    for (const link of links) {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    }
+</script>
+
 </body>
 </html>
+
